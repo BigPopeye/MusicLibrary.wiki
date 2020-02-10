@@ -1,5 +1,5 @@
-Submit 1st week - Basic version of the music library
+Beta - Basic version of the music library
 
-Submit 2nd week - Bonus added version - play the music from the app
+1.0 - Bonus added version - play the music from the app
 
-Submit 3rd week - personally version - add what ever you like
+2.0 - personally version - add what ever you like
