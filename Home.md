@@ -5,5 +5,5 @@ Daily Plan
 
 [Roadmap](https://github.com/BigPopeye/MusicLibray/wiki/RoadMap)
 
-Resources 
+[Resources and References](https://github.com/BigPopeye/MusicLibray/wiki/Resources-and-References)
 
