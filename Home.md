@@ -7,5 +7,7 @@ Welcome to the Music Library wiki!
 
 [Roadmap](https://github.com/BigPopeye/MusicLibray/wiki/RoadMap)
 
+[Meeting Notes](https://github.com/BigPopeye/MusicLibray/wiki/Meeting-Notes)
+
 [References](https://github.com/BigPopeye/MusicLibray/wiki/Resources-and-References)
 
