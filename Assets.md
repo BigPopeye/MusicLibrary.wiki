@@ -1,1 +1,1 @@
-Prototypes, diagrams etc.
+Prototypes, diagrams, UI, data etc.
