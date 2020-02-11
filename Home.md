@@ -1,7 +1,7 @@
 Welcome to the MusicLibray wiki!
 
 
-Daily Plan
+[Dev Plan](https://github.com/BigPopeye/MusicLibray/projects/1)
 
 [Roadmap](https://github.com/BigPopeye/MusicLibray/wiki/RoadMap)
 
