@@ -5,7 +5,7 @@
 > 3. Use Git project to sync our work.
 
 Notes:
-1. [Use Case and Classes](https://github.com/BigPopeye/MusicLibray/wiki/Requirements)
+1. [Use Case and Classes](https://github.com/BigPopeye/MusicLibray/wiki/Requirements) , check [Project Kanban](https://github.com/BigPopeye/MusicLibray/projects/1)
 2. Responsibilities
  - Songs (blue ones) : Susana
  - Playlists (orange ones) : Prachi
