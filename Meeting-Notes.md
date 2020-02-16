@@ -1,16 +1,35 @@
+* Feb 16
+> Agenda
+> 1. Confirm the version 1.0 class and function
+> 2. Divided our responsibilities by volunteer
+> 3. Use Git project to sync our work.
+
+Notes:
+1. [Use Case and Classes](https://github.com/BigPopeye/MusicLibray/wiki/Requirements)
+2. Responsibilities
+ - Songs (blue ones) : Susana
+ - Playlists (orange ones) : Prachi
+ - Categories (purple ones) :  TBD
+ - deal with song and playlist :  TBD
+ - Assets : Olive
+ - Basic UI frame work : Olive
+3. Check point
+ - Pre-work : Basic UI frame work and Assets @Olive --- 02.16
+ - All the APIs (all the methods needed, define the return type and parameters, but do not need implement them) --- 02.18
+ - Mid-meeting : 02:19 8:00 PM
+
 * Feb 12
 > Agenda
 > 1. Requirement - Brainstorm, delimit functions of the first version(beta).
-> 2. Next - Decide what we're gonna do next
-> 3. Teamwork - Go over git repository, projects, and wiki, add each of us to the repository collaborator.
 
+Notes
+Reached agreement on the UI and scope of the first version.
 
 
 * Feb 10
 > Agenda
-> 1. Teamwork - Go over git repository, projects, and wiki, add each of us to the repository collaborator.
-> 2. Requirement - Brainstorm, delimit functions of the beta version.
-> 3. Next - Decide what we're gonna do next
+> 1. Requirement - Brainstorm, delimit functions of the beta version.
+> 2. Next - Decide what we're gonna do next
 
 Notes
 Rose and I attended
