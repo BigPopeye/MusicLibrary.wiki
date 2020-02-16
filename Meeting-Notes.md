@@ -1,4 +1,4 @@
-* Feb 16
+## Feb 16
 > Agenda
 > 1. Confirm the version 1.0 class and function
 > 2. Divided our responsibilities by volunteer
@@ -18,7 +18,8 @@ Notes:
  - All the APIs (all the methods needed, define the return type and parameters, but do not need implement them) --- 02.18
  - Mid-meeting : 02:19 8:00 PM
 
-* Feb 12
+
+## Feb 12
 > Agenda
 > 1. Requirement - Brainstorm, delimit functions of the first version(beta).
 
@@ -26,7 +27,7 @@ Notes
 Reached agreement on the UI and scope of the first version.
 
 
-* Feb 10
+## Feb 10
 > Agenda
 > 1. Requirement - Brainstorm, delimit functions of the beta version.
 > 2. Next - Decide what we're gonna do next
