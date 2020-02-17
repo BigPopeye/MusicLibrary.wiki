@@ -8,7 +8,7 @@
 ![5-addSongToPlaylist](https://user-images.githubusercontent.com/34418672/74635825-a0163c00-511b-11ea-9f51-373f73f3f5ff.png)
 
 ## Use Case and Classes
-![UseCase-MusicLibrary](https://user-images.githubusercontent.com/34418672/74614039-30776100-50c9-11ea-94a9-795cf3873fa0.jpg)
+![UseCase-MusicLibrary](https://user-images.githubusercontent.com/34418672/74636063-1b77ed80-511c-11ea-8418-00c44519892d.jpg)
 
 
 ### User Story - to be discussed
