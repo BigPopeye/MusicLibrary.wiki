@@ -5,5 +5,9 @@
 * * [UWP Design Tool Kit](https://docs.microsoft.com/en-us/windows/uwp/design/downloads/)
 * * [UI Font](https://docs.microsoft.com/en-us/windows/uwp/design/style/segoe-ui-symbol-font)
 
+* Samples 
+* * [UWP App Samples](https://github.com/microsoft/Windows-universal-samples)
+* * [UWP Xaml-Controls-Gallery](https://github.com/Microsoft/Xaml-Controls-Gallery)
+
 * APIs
 * * [Get Music properties](https://docs.microsoft.com/en-us/uwp/api/windows.storage.fileproperties.musicproperties)
