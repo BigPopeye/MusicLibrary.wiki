@@ -1,3 +1,11 @@
+## Feb 19
+> Agenda
+> 1. Go over the problems we faced, try to find out ways to solve them.
+> 2. Discuss the basic UI frame that supports our design's navigation.
+
+Notes:
+1. Agreed on the UI frame, and uploaded it to the [git repository](https://github.com/BigPopeye/MusicLibray).
+
 ## Feb 16
 > Agenda
 > 1. Confirm the version 1.0 class and function
