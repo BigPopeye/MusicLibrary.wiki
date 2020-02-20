@@ -11,3 +11,6 @@
 
 * APIs
 * * [Get Music properties](https://docs.microsoft.com/en-us/uwp/api/windows.storage.fileproperties.musicproperties)
+
+* Links
+* * [Implement navigation between two pages](https://docs.microsoft.com/en-us/windows/uwp/design/basics/navigate-between-two-pages)
