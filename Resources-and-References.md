@@ -14,3 +14,4 @@
 
 * Links
 * * [Implement navigation between two pages](https://docs.microsoft.com/en-us/windows/uwp/design/basics/navigate-between-two-pages)
+* * [Navigation history and backwards navigation for UWP apps](https://docs.microsoft.com/en-us/windows/uwp/design/basics/navigation-history-and-backwards-navigation)
