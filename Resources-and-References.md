@@ -15,3 +15,4 @@
 * Links
 * * [Implement navigation between two pages](https://docs.microsoft.com/en-us/windows/uwp/design/basics/navigate-between-two-pages)
 * * [Navigation history and backwards navigation for UWP apps](https://docs.microsoft.com/en-us/windows/uwp/design/basics/navigation-history-and-backwards-navigation)
+* * [Bind-and-update-observablecollectiont-to-menuflyoutsubitem](https://stackoverflow.com/questions/39439218/bind-and-update-observablecollectiont-to-menuflyoutsubitem)
